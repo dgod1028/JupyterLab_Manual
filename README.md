@@ -84,9 +84,6 @@ JupyterLabのメニュー表示を日本語化する手順です。
 
 1. **新規タブを開く**  
    ランチャーから 下記のどちらかの +　を押すことで、新たなタブを開くことができ、そこからpythonを起動することが可能です。
-   ```python
-   print("JupyterLabの動作確認OK")
-   ```
 
    <div align="center">
    <img src="https://drive.google.com/uc?export=view&id=1le83uPKHCtpo77mQwBbS_X_t252c5xPu" width="80%">
